@@ -65,7 +65,3 @@ ProductCard.js
 
 ### 6.2. Giao diện màn hình ngang
 <img width="1884" height="871" alt="image" src="https://github.com/user-attachments/assets/1dff18c4-2409-4578-bacf-dabe12414b07" />
-
-
-### 6.5. Component ProductCard
-![ProductCard](./screenshots/product-card.png)
