@@ -9,7 +9,7 @@
 - Component: ProductCard
 
 ## 2. Link ứng dụng Expo
-https://snack.expo.dev/@hoanghai0501/-screenapp
+https://snack.expo.dev/@hoanghai0501/screenapp
 
 ## 3. Các chức năng
 
