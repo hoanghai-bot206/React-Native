@@ -1,42 +1,81 @@
-BÀI TẬP 03 – STUDENT APP
+# BÀI TẬP 03 – STUDENT APP
+
 1. Thông tin bài tập
+
 Tên ứng dụng: StudentApp
+
 Môn học: React Native
+
 Bài tập: BT03 – Quản lý sinh viên
+
 Framework: React Native (Expo)
+
 Thư viện cơ sở dữ liệu: expo-sqlite
+
 Ngôn ngữ: JavaScript
+
 2. Link ứng dụng Expo
+
 Tên bài nộp: StudentApp
-Expo Snack: [Dán link ứng dụng Expo của bạn tại đây]
+
+Expo Snack: https://snack.expo.dev/@hoanghai0501/studentapp
+
 3. Các chức năng đã thực hiện
+
 3.1. Quản lý lớp học
+
 Thêm lớp học mới.
+
 Chỉnh sửa tên lớp học.
+
 Xóa lớp học.
+
 Hiển thị danh sách lớp học.
+
 3.2. Quản lý sinh viên
+
 Thêm sinh viên mới.
+
 Chỉnh sửa thông tin sinh viên.
+
 Xóa sinh viên.
+
 Hiển thị danh sách sinh viên.
+
 Quản lý mã sinh viên, họ tên, email, số điện thoại và điểm.
+
 3.3. Tìm kiếm và sắp xếp
+
 Tìm kiếm sinh viên theo mã.
+
 Tìm kiếm sinh viên theo họ tên.
+
 Lọc sinh viên theo lớp học.
+
 Sắp xếp theo họ tên.
+
 Sắp xếp theo điểm.
+
 3.4. Thống kê
+
 Hiển thị số lượng sinh viên của từng lớp.
+
 Tính điểm trung bình của từng lớp.
+
 3.5. Lưu trữ dữ liệu
+
 Sử dụng SQLite để lưu dữ liệu.
+
 Tạo hai bảng classes và students.
+
 Thiết lập quan hệ một–nhiều giữa lớp học và sinh viên.
+
 Sử dụng truy vấn SQL có tham số.
+
 Dữ liệu được lưu trong cơ sở dữ liệu để sử dụng lại khi mở ứng dụng.
+
 4. Các thành phần giao diện
+
 4.1. Giao diện chính
 
 Màn hình chính của ứng dụng StudentApp gồm các chức năng Sinh viên, Lớp học và Thống kê.
